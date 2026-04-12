@@ -24,6 +24,7 @@ function App() {
         <FooterBottom />
       </div>
     </div>
-
+  );
+}
 
 export default App;
